@@ -1,7 +1,7 @@
 <h1 align="center">Saeid EL Gabry</h1>
 <p align="center">
   <strong>Digital Forensics &amp; Incident Response</strong><br>
-  Computer Science student specializing in Information Security &amp; Digital Forensics
+  🇪🇬 Egyptian Computer Science student specializing in Information Security &amp; Digital Forensics
 </p>
 <p align="center">
   <a href="#practical-work">Practical work</a> &nbsp;·&nbsp;

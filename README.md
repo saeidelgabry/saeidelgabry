@@ -1,55 +1,125 @@
 <h1 align="center">Saeid EL Gabry</h1>
+
 <p align="center">
   <strong>Digital Forensics &amp; Incident Response</strong><br>
   🇪🇬 Egyptian Computer Science student specializing in Information Security &amp; Digital Forensics
 </p>
+
 <p align="center">
-  <a href="#practical-work">Practical work</a> &nbsp;·&nbsp;
-  <a href="#technical-focus">Technical focus</a> &nbsp;·&nbsp;
+  <a href="#about-me">About Me</a> &nbsp;·&nbsp;
+  <a href="#technical-focus">Technical Focus</a> &nbsp;·&nbsp;
+  <a href="#practical-work">Practical Work</a> &nbsp;·&nbsp;
+  <a href="#technical-toolkit">Technical Toolkit</a> &nbsp;·&nbsp;
   <a href="https://github.com/saeidelgabry?tab=repositories">Repositories</a>
 </p>
 
-I study how investigators reconstruct incidents from Windows artifacts and network traffic. I’m especially interested in critical infrastructure, where responders have to preserve evidence while keeping essential services available.
+---
 
-## Practical work
+## About Me
 
-### Windows triage · Did a remote client connect?
+My primary focus is Digital Forensics and Incident Response (DFIR), supported by a strong interest in computer systems, network security, and low-level programming.
 
-I used `netstat -ano` to examine a TCP listener and its process ID. After I stopped a Windows service, I repeated the check. The listener had disappeared.
+I study how operating systems, applications, and networks leave digital evidence, how investigators reconstruct security incidents, and how organizations identify, contain, and recover from cyber threats.
 
-**What I could establish** — The timing suggested a link between the service and the listener. I’d confirm ownership by matching the process ID to the service while it was running.
+I am particularly interested in complex digital investigations, advanced threats, and the protection of critical infrastructure.
 
-**What remained open** — A `LISTENING` entry alone couldn’t tell me whether a client had connected. I’d look for a matching session in network logs and verify that the logs covered the time in question.
+My approach emphasizes understanding underlying mechanisms, independent problem-solving, evidence-based analysis, and reproducible technical research.
 
-### Network segmentation · VLANs and trunking
+## Technical Focus
 
-I configured switch access ports and trunk links in Packet Tracer. I completed the *Implement VLANs and Trunking* lab with a **100% assessment score**.
-
-<details>
-<summary><strong>Lab design · Reconstructing a Windows sign-in timeline</strong></summary>
-
-My next forensic lab will test how much a sequence of failed and successful sign-ins can reveal about who used an account.
-
-1. Record a known sequence of sign-in attempts in an isolated virtual machine.
-2. Export the event logs, record their SHA-256 hashes, and analyze copies.
-3. Use Python to build a UTC timeline from timestamps, account names, logon types, and available source addresses.
-4. Compare the timeline with the test record. Identify gaps and distinguish evidence of account activity from evidence of a person’s identity.
-
-</details>
-
-## Technical focus
-
-| Area | What I’m learning |
+| Domain | Areas of Interest |
 | --- | --- |
-| **Digital forensics** | Preserve evidence, document chain of custody, and correlate disk, memory, and network artifacts. |
-| **Incident response** | Determine the scope of an incident, weigh containment options, and verify recovery. |
-| **Threat hunting and detection** | Test hypotheses against host and network activity and check for false positives. |
-| **Malware analysis and reverse engineering** | Connect program behavior to the traces it leaves on a system. |
-| **Cyber threat intelligence** | Assess source reliability and explain the confidence behind a finding. |
+| **Digital Forensics** | Disk, memory, network, and operating system forensics, evidence integrity, and timeline reconstruction |
+| **Incident Response** | Incident triage, investigation, containment, eradication, and recovery |
+| **Threat Hunting** | Behavioral analysis, hypothesis-driven investigations, and detection of suspicious activity |
+| **Malware Analysis** | Static and dynamic analysis, executable structure, and behavioral investigation |
+| **Reverse Engineering** | Computer architecture, assembly language, debugging, and program behavior |
+| **Cyber Threat Intelligence** | Threat actor analysis, adversary behavior, campaign research, and intelligence assessment |
+| **Detection Engineering** | Log analysis, detection logic, event correlation, and false-positive reduction |
+| **Network Security** | Network architecture, segmentation, routing, traffic analysis, and infrastructure security |
+| **Systems Security** | Operating system internals, memory management, processes, and access control |
 
-**Programming and scripting** &nbsp; `Python` `C` `PowerShell` `Bash`  
-**Systems and networking** &nbsp; `Windows` `Linux` `TCP/IP` `Packet Tracer`
+## Practical Work
 
-## Web security and bug bounty
+My practical studies are organized around controlled laboratory environments, technical investigations, and independent engineering projects.
 
-I’m interested in authorized web security research, especially understanding the root cause of a vulnerability and verifying the fix. I’ll publish findings only when the program permits disclosure.
+### Digital Forensics & Incident Response
+
+- Digital evidence acquisition, preservation, and verification
+- Evidence integrity and cryptographic hashing
+- Chain of custody and forensic documentation
+- File system analysis and deleted file recovery
+- Windows Registry and operating system artifacts
+- USB device and peripheral activity investigation
+- Browser history and application artifacts
+- Event log analysis and timeline reconstruction
+- Volatile memory and process analysis
+- Network traffic and packet analysis
+- Incident investigation and technical reporting
+
+### Network Engineering & Security
+
+- Network architecture and topology design
+- IPv4 and IPv6 addressing and subnetting
+- Switching, VLANs, and trunking
+- Static and dynamic routing
+- Access control and network segmentation
+- Network address translation
+- Network monitoring, verification, and troubleshooting
+
+### Security Research & Automation
+
+- Python and PowerShell automation
+- Digital evidence processing utilities
+- Log parsing and event correlation
+- File integrity verification
+- Operating system and application behavior analysis
+- Defensive malware research
+- Threat detection and investigation workflows
+
+### Web Security & Bug Bounty
+
+- Web application architecture and security fundamentals
+- Authentication and authorization concepts
+- Secure coding and vulnerability remediation
+- Authorized laboratory research
+- Responsible disclosure and technical reporting
+
+These areas represent my ongoing studies and planned practical work. Completed investigations and projects will be documented in their respective repositories.
+
+## Technical Toolkit
+
+| Category | Technologies |
+| --- | --- |
+| **Programming** | `Python` `C` |
+| **Scripting** | `PowerShell` `Bash` |
+| **Operating Systems** | `Windows` `Linux` |
+| **Networking** | `TCP/IP` `IPv4` `IPv6` `Packet Tracer` |
+| **Development & Version Control** | `Git` `GitHub` |
+
+## Investigation & Documentation Standards
+
+I aim to document technical projects and investigations using a consistent methodology.
+
+1. Define the objective, scope, and authorization.
+2. Document the environment and initial conditions.
+3. Identify and preserve relevant evidence.
+4. Establish hypotheses and expected outcomes.
+5. Perform controlled testing and technical analysis.
+6. Validate findings against supporting evidence.
+7. Document limitations and alternative explanations.
+8. Present conclusions, recommendations, and reproducible procedures.
+
+## Research Ethics
+
+All practical research is conducted within authorized environments and permitted scopes.
+
+I prioritize evidence integrity, confidentiality, responsible disclosure, and the ethical use of technical knowledge. Sensitive information and restricted materials are excluded from public repositories.
+
+---
+
+<p align="center">
+  <a href="https://github.com/saeidelgabry?tab=repositories">
+    <strong>Explore My Repositories</strong>
+  </a>
+</p>
